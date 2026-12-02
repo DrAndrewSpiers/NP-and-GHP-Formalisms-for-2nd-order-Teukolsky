@@ -8,6 +8,7 @@ The motivation for adapting García-Parrado Gómez-Lobo's notebook began to prod
 Author: Andrew R.C. Spiers
 andrewsp33@hotmail.com
 https://github.com/DrAndrewSpiers
+https://doi.org/10.5281/zenodo.24751109
 Department of Mathematical Sciences, University of Nottingham.
 10/05/2023
 
@@ -16,7 +17,7 @@ Notebook created in Mathematica 13.0
 
 ####  Citation guide
 
-If you use this notebook for research please cite the accompanying paper:
+If you use this notebook for research please cite it https://doi.org/10.5281/zenodo.24751109 and the accompanying paper:
 
 Title: Second-order Teukolsky formalism in Kerr spacetime: formulation and nonlinear source
 Authors: Andrew Spiers, Adam Pound and Jordan Moxon
